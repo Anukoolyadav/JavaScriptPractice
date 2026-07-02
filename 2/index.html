@@ -1,22 +1,26 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <style>
-        body{
-            background-color: #e71a6f1b;
-            color: red;
-            text-align: center;
-        }
+      body {
+        background-color: #e71a6f1b;
+        color: red;
+        text-align: center;
+      }
+      .done {
+        text-decoration: line-through;
+        opacity: 0.5;
+        color: gray;
+      }
     </style>
-</head>
-<body>
-    Hello <input type="text" id="inputtask" placeholder="write task here">
+  </head>
+  <body>
+    Hello <input type="text" id="inputtask" placeholder="write task here" />
     <button id="addtask">Add</button>
     <ol id="list"></ol>
-
-</body>
-<script src="script.js"></script>
+  </body>
+  <script src="script.js"></script>
 </html>
