@@ -29,3 +29,31 @@ add.addEventListener("click", function () {
   output.appendChild(x);
   input.value = "";
 });
+
+input.addEventListener("keypress", function (e) {
+    if (e.key === "Enter") {
+        add.click();
+    }
+});
+
+// input.addEventListener('mouseover', function () {
+//     input.style.border=2;
+// })
+input.addEventListener('focus', function () {
+    input.style.border = "12px solid red";
+})
+
+input.addEventListener('blur', function () {
+    input.style.border = "";
+})
+
+output.addEventListener("mouseover", function (e) {
+    if (e.target.tagName === "LI" || e.target.tagName==="BUTTON") {
+        e.target.closest("li").style.backgroundColor = "lightyellow";
+    }
+});
+output.addEventListener("mouseout", function (e) {
+  if (e.target.tagName === "LI" || e.target.tagName==="BUTTON") {
+    e.target.closest("li").style.backgroundColor = "";
+  }
+});
